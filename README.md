@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Dhanashri Bairat!
 
-<!--
-**Dhanashri2467/Dhanashri2467** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### First-Year B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+- Currently learning C Programming and Java.
+- Interested in Software Development and Technology.
+- Exploring Data Structures and Problem Solving.
+- Working on improving my programming skills through practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- C Programming (Learning)
+- HTML (Learning)
+- Java (Learning)
+
+### Currently Learning
+- Programming Fundamentals
+- Data Structures
+- Git and GitHub
+
+### Goals
+- Build real-world projects.
+- Improve problem-solving skills.
+- Contribute to open-source projects.
+
+### Connect with me
+- LinkedIn: linkedin.com/in/dhanashri-bairat-05081042b
+
